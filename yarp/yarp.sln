@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "reverse-proxy", "reverse-proxy\reverse-proxy.csproj", "{AC56B994-9ADE-4CA6-872C-CD80FBB927DB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YarpGateway", "YarpGateway\YarpGateway.csproj", "{8F151947-5045-4A0B-96D0-2344B34692E5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "positive", "positive\positive.csproj", "{E9686E20-45AA-4B20-BAA1-213E8EB569A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebsiteUpgrade", "WebsiteUpgrade\WebsiteUpgrade.csproj", "{04307873-B48F-45A8-BDA6-3BBFCD18B757}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AC56B994-9ADE-4CA6-872C-CD80FBB927DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AC56B994-9ADE-4CA6-872C-CD80FBB927DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AC56B994-9ADE-4CA6-872C-CD80FBB927DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AC56B994-9ADE-4CA6-872C-CD80FBB927DB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F151947-5045-4A0B-96D0-2344B34692E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F151947-5045-4A0B-96D0-2344B34692E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F151947-5045-4A0B-96D0-2344B34692E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F151947-5045-4A0B-96D0-2344B34692E5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E9686E20-45AA-4B20-BAA1-213E8EB569A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E9686E20-45AA-4B20-BAA1-213E8EB569A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E9686E20-45AA-4B20-BAA1-213E8EB569A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E9686E20-45AA-4B20-BAA1-213E8EB569A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{04307873-B48F-45A8-BDA6-3BBFCD18B757}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04307873-B48F-45A8-BDA6-3BBFCD18B757}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04307873-B48F-45A8-BDA6-3BBFCD18B757}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04307873-B48F-45A8-BDA6-3BBFCD18B757}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B82DF6C1-F0F2-4B6F-8DEF-F5D3228C14B9}
+	EndGlobalSection
+EndGlobal
